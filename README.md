@@ -6,13 +6,6 @@ on demographic, lifestyle, and academic factors.\
 The notebook includes data cleaning, preprocessing, exploratory analysis
 of categorical attributes, and a CatBoost-based prediction model.
 
-## 📂 Project Structure
-
-    📁 Student-Mental-Health
-    │── 📄 Student mental health .ipynb     # Main analysis & ML notebook
-    │── 📄 students_mental_health_survey.csv  # Dataset (if included)
-    │── 📄 README.md                        # Project documentation
-
 ## 🎯 Objectives
 
 The notebook performs the following tasks:
@@ -40,8 +33,8 @@ The notebook performs:
 EDA focuses primarily on categorical columns and how they correlate with
 mental-health indicators such as:
 
--   **Stress level**\
--   **Anxiety score**\
+-   **Stress level**
+-   **Anxiety score**
 -   **Depression score**
 
 ## 🧹 Data Preprocessing
@@ -60,13 +53,13 @@ encoding.
 
 ### **CatBoostClassifier**
 
--   Handles categorical data efficiently\
--   Reduces preprocessing overhead\
+-   Handles categorical data efficiently
+-   Reduces preprocessing overhead
 -   Provides fast and accurate gradient boosting
 
-Workflow: - Train-test split\
-- Model training\
-- Prediction\
+Workflow: - Train-test split
+- Model training
+- Prediction
 - Performance evaluation
 
 ## 🧰 Technologies Used
@@ -80,41 +73,18 @@ Workflow: - Train-test split\
 -   CatBoost
 -   Jupyter Notebook
 
-## ▶️ How to Run the Notebook
-
-1.  Clone the repository:
-
-    ``` bash
-    git clone https://github.com/your-username/Student-Mental-Health.git
-    ```
-
-2.  Install required packages:
-
-    ``` bash
-    pip install -r requirements.txt
-    ```
-
-3.  Open the notebook:
-
-    ``` bash
-    jupyter notebook
-    ```
-
-4.  Run:\
-    **Student mental health .ipynb**
-
 ## 📈 Key Insights
 
--   Many features are categorical\
--   Stress, anxiety, and depression analyzed via category distributions\
--   Encoding is crucial for ML performance\
+-   Many features are categorical
+-   Stress, anxiety, and depression analyzed via category distributions
+-   Encoding is crucial for ML performance
 -   CatBoost performs well with categorical data
 
 ## 🚀 Future Improvements
 
--   Add hyperparameter tuning\
--   Compare additional ML models\
--   Visualize performance metrics\
+-   Add hyperparameter tuning
+-   Compare additional ML models
+-   Visualize performance metrics
 -   Build a Streamlit dashboard
 
 ## 🤝 Contributing
