@@ -2,7 +2,7 @@
 
 This project analyzes a **Student Mental Health Survey dataset** and
 builds a **machine-learning model to predict depression levels** based
-on demographic, lifestyle, and academic factors.\
+on demographic, lifestyle, and academic factors.
 The notebook includes data cleaning, preprocessing, exploratory analysis
 of categorical attributes, and a CatBoost-based prediction model.
 
@@ -10,24 +10,24 @@ of categorical attributes, and a CatBoost-based prediction model.
 
 The notebook performs the following tasks:
 
--   Load and inspect the Student Mental Health dataset\
--   Handle duplicates and missing values\
--   Explore categorical features and their relationship with\
-    **stress level**, **anxiety score**, and **depression score**\
+-   Load and inspect the Student Mental Health dataset
+-   Handle duplicates and missing values
+-   Explore categorical features and their relationship with
+    **stress level**, **anxiety score**, and **depression score**
 -   Preprocess data:
-    -   Manually map ordinal categories\
-    -   One-hot encode nominal categorical columns\
+    -   Manually map ordinal categories
+    -   One-hot encode nominal categorical columns
 -   Train and evaluate a **CatBoost** model for depression prediction
 
 ## 📊 Exploratory Data Analysis (EDA)
 
 The notebook performs:
 
--   `df.head()`, `df.info()`, `df.describe()`\
--   Visual exploration of categorical variables\
--   Summary of missing values\
--   Removal of duplicates (`drop_duplicates`)\
--   Dropping rows with missing data (`dropna`)\
+-   `df.head()`, `df.info()`, `df.describe()`
+-   Visual exploration of categorical variables
+-   Summary of missing values
+-   Removal of duplicates (`drop_duplicates`)
+-   Dropping rows with missing data (`dropna`)
 -   Automated EDA using **ydata_profiling.ProfileReport**
 
 EDA focuses primarily on categorical columns and how they correlate with
